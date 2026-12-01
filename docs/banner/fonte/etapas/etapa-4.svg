@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840">
+<title>Etapa 4 – Implementação</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M40 68 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="112" cy="140" r="34" fill="#fff"/>
+<text x="112" y="154" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">4</text>
+<text x="166" y="153" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Implementação</text>
+<circle cx="300.0" cy="340" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+  <path d="M276.0 310 l-28 30 l28 30"/>
+  <path d="M324.0 310 l28 30 l-28 30"/>
+  <path d="M310.0 298 l-20 84"/>
+</g>
+<rect x="64" y="460" width="472" height="58" rx="29" fill="#fff" stroke="#cccccc" stroke-width="2.5"/>
+<circle cx="93" cy="489" r="22" fill="#111111"/>
+<text x="93" y="499" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="126" y="498" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="23" fill="#1a1a1a">Autenticação e cadastros</text>
+<rect x="64" y="534" width="472" height="58" rx="29" fill="#fff" stroke="#cccccc" stroke-width="2.5"/>
+<circle cx="93" cy="563" r="22" fill="#111111"/>
+<text x="93" y="573" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="126" y="572" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="23" fill="#1a1a1a">Lançamento com validação</text>
+<rect x="64" y="608" width="472" height="58" rx="29" fill="#fff" stroke="#cccccc" stroke-width="2.5"/>
+<circle cx="93" cy="637" r="22" fill="#111111"/>
+<text x="93" y="647" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="126" y="646" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="23" fill="#1a1a1a">Competência, arquivo BPA e HTTPS</text>
+<line x1="78" y1="704" x2="522" y2="704" stroke="#cccccc" stroke-width="2.5"/>
+<text x="300.0" y="744" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">Java · Spring Boot</text>
+<text x="300.0" y="778" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">PostgreSQL · HTML/CSS/JS</text>
+</svg>

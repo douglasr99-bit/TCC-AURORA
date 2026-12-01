@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840">
+<title>Etapa 5 – Testes e validação</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M40 68 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="112" cy="140" r="34" fill="#fff"/>
+<text x="112" y="154" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">5</text>
+<text x="166" y="132" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Testes e</text>
+<text x="166" y="174" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">validação</text>
+<circle cx="300.0" cy="340" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M300.0 286 l46 16 v34 c0 30 -20 50 -46 60 c-26 -10 -46 -30 -46 -60 v-34 z"/>
+  <path d="M278.0 340 l16 16 l30 -32" stroke-width="8"/>
+</g>
+<text x="300.0" y="502.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Testes unitários (JUnit), de</text>
+<text x="300.0" y="544.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">integração e pela interface;</text>
+<text x="300.0" y="586.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">arquivo conferido campo a</text>
+<text x="300.0" y="628.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">campo com o layout</text>
+<line x1="78" y1="704" x2="522" y2="704" stroke="#cccccc" stroke-width="2.5"/>
+<text x="300.0" y="744" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">91 testes aprovados</text>
+<text x="300.0" y="778" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">somente dados fictícios</text>
+</svg>

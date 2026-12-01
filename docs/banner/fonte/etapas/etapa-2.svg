@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840">
+<title>Etapa 2 – Modelagem</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M40 68 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="112" cy="140" r="34" fill="#fff"/>
+<text x="112" y="154" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">2</text>
+<text x="166" y="153" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Modelagem</text>
+<circle cx="300.0" cy="340" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="280.0" y="286" width="40" height="30" rx="5"/>
+  <rect x="244.0" y="364" width="40" height="30" rx="5"/>
+  <rect x="316.0" y="364" width="40" height="30" rx="5"/>
+  <path d="M300.0 316 v22 M264.0 364 v-26 h72 v26"/>
+</g>
+<text x="300.0" y="547.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Casos de uso, classes,</text>
+<text x="300.0" y="589.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">sequência e atividades;</text>
+<text x="300.0" y="631.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">modelos conceitual e</text>
+<text x="300.0" y="673.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">lógico do banco (draw.io)</text>
+</svg>

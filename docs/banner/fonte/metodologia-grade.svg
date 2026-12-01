@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1740" viewBox="0 0 1800 1740">
+<title>Etapas da metodologia do Aurora</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M40 68 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="112" cy="140" r="34" fill="#fff"/>
+<text x="112" y="154" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">1</text>
+<text x="166" y="132" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Levantamento</text>
+<text x="166" y="174" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">de requisitos</text>
+<circle cx="300.0" cy="340" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="258.0" y="294" width="84" height="102" rx="10"/>
+  <rect x="280.0" y="284" width="40" height="20" rx="6" fill="#fff"/>
+  <path d="M272.0 330 l8 8 l14 -16"/><line x1="304.0" y1="332" x2="330.0" y2="332"/>
+  <path d="M272.0 362 l8 8 l14 -16"/><line x1="304.0" y1="364" x2="330.0" y2="364"/>
+</g>
+<text x="300.0" y="526.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Experiência do estágio</text>
+<text x="300.0" y="568.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">e documentação oficial</text>
+<text x="300.0" y="610.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">do DATASUS: layout do</text>
+<text x="300.0" y="652.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">BPA, manuais, SIGTAP e</text>
+<text x="300.0" y="694.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">tabelas do SIA</text>
+<line x1="574" y1="420.0" x2="608" y2="420.0" stroke="#8c8c8c" stroke-width="8" stroke-linecap="round"/><path d="M600 402.0 L626 420.0 L600 438.0 z" fill="#8c8c8c"/>
+<rect x="640" y="40" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M640 68 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="712" cy="140" r="34" fill="#fff"/>
+<text x="712" y="154" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">2</text>
+<text x="766" y="153" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Modelagem</text>
+<circle cx="900.0" cy="340" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="880.0" y="286" width="40" height="30" rx="5"/>
+  <rect x="844.0" y="364" width="40" height="30" rx="5"/>
+  <rect x="916.0" y="364" width="40" height="30" rx="5"/>
+  <path d="M900.0 316 v22 M864.0 364 v-26 h72 v26"/>
+</g>
+<text x="900.0" y="547.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Casos de uso, classes,</text>
+<text x="900.0" y="589.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">sequência e atividades;</text>
+<text x="900.0" y="631.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">modelos conceitual e</text>
+<text x="900.0" y="673.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">lógico do banco (draw.io)</text>
+<line x1="1174" y1="420.0" x2="1208" y2="420.0" stroke="#8c8c8c" stroke-width="8" stroke-linecap="round"/><path d="M1200 402.0 L1226 420.0 L1200 438.0 z" fill="#8c8c8c"/>
+<rect x="1240" y="40" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M1240 68 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="1312" cy="140" r="34" fill="#fff"/>
+<text x="1312" y="154" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">3</text>
+<text x="1366" y="153" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Prototipação</text>
+<circle cx="1500.0" cy="340" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="1444.0" y="294" width="112" height="92" rx="10"/>
+  <line x1="1444.0" y1="316" x2="1556.0" y2="316"/>
+  <circle cx="1458.0" cy="305" r="2.5" fill="#111111"/><circle cx="1470.0" cy="305" r="2.5" fill="#111111"/>
+  <rect x="1458.0" y="330" width="38" height="42" rx="4"/>
+  <line x1="1508.0" y1="334" x2="1542.0" y2="334"/>
+  <line x1="1508.0" y1="350" x2="1542.0" y2="350"/>
+  <line x1="1508.0" y1="366" x2="1530.0" y2="366"/>
+</g>
+<text x="1500.0" y="547.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Wireframes das telas</text>
+<text x="1500.0" y="589.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">principais, com foco</text>
+<text x="1500.0" y="631.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">na prevenção e no</text>
+<text x="1500.0" y="673.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">tratamento de erros</text>
+<rect x="40" y="940" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M40 968 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="112" cy="1040" r="34" fill="#fff"/>
+<text x="112" y="1054" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">4</text>
+<text x="166" y="1053" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Implementação</text>
+<circle cx="300.0" cy="1240" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+  <path d="M276.0 1210 l-28 30 l28 30"/>
+  <path d="M324.0 1210 l28 30 l-28 30"/>
+  <path d="M310.0 1198 l-20 84"/>
+</g>
+<rect x="64" y="1360" width="472" height="58" rx="29" fill="#fff" stroke="#cccccc" stroke-width="2.5"/>
+<circle cx="93" cy="1389" r="22" fill="#111111"/>
+<text x="93" y="1399" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="126" y="1398" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="23" fill="#1a1a1a">Autenticação e cadastros</text>
+<rect x="64" y="1434" width="472" height="58" rx="29" fill="#fff" stroke="#cccccc" stroke-width="2.5"/>
+<circle cx="93" cy="1463" r="22" fill="#111111"/>
+<text x="93" y="1473" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="126" y="1472" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="23" fill="#1a1a1a">Lançamento com validação</text>
+<rect x="64" y="1508" width="472" height="58" rx="29" fill="#fff" stroke="#cccccc" stroke-width="2.5"/>
+<circle cx="93" cy="1537" r="22" fill="#111111"/>
+<text x="93" y="1547" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="126" y="1546" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="23" fill="#1a1a1a">Competência, arquivo BPA e HTTPS</text>
+<line x1="78" y1="1604" x2="522" y2="1604" stroke="#cccccc" stroke-width="2.5"/>
+<text x="300.0" y="1644" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">Java · Spring Boot</text>
+<text x="300.0" y="1678" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">PostgreSQL · HTML/CSS/JS</text>
+<line x1="574" y1="1320.0" x2="608" y2="1320.0" stroke="#8c8c8c" stroke-width="8" stroke-linecap="round"/><path d="M600 1302.0 L626 1320.0 L600 1338.0 z" fill="#8c8c8c"/>
+<rect x="640" y="940" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M640 968 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="712" cy="1040" r="34" fill="#fff"/>
+<text x="712" y="1054" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">5</text>
+<text x="766" y="1032" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Testes e</text>
+<text x="766" y="1074" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">validação</text>
+<circle cx="900.0" cy="1240" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M900.0 1186 l46 16 v34 c0 30 -20 50 -46 60 c-26 -10 -46 -30 -46 -60 v-34 z"/>
+  <path d="M878.0 1240 l16 16 l30 -32" stroke-width="8"/>
+</g>
+<text x="900.0" y="1402.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Testes unitários (JUnit), de</text>
+<text x="900.0" y="1444.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">integração e pela interface;</text>
+<text x="900.0" y="1486.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">arquivo conferido campo a</text>
+<text x="900.0" y="1528.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">campo com o layout</text>
+<line x1="678" y1="1604" x2="1122" y2="1604" stroke="#cccccc" stroke-width="2.5"/>
+<text x="900.0" y="1644" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">91 testes aprovados</text>
+<text x="900.0" y="1678" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#111111" text-anchor="middle">somente dados fictícios</text>
+<line x1="1174" y1="1320.0" x2="1208" y2="1320.0" stroke="#8c8c8c" stroke-width="8" stroke-linecap="round"/><path d="M1200 1302.0 L1226 1320.0 L1200 1338.0 z" fill="#8c8c8c"/>
+<rect x="1240" y="940" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M1240 968 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="1312" cy="1040" r="34" fill="#fff"/>
+<text x="1312" y="1054" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">6</text>
+<text x="1366" y="1053" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Documentação</text>
+<circle cx="1500.0" cy="1240" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1460.0 1186 h56 l26 26 v82 h-82 z"/>
+  <path d="M1516.0 1186 v26 h26"/>
+  <line x1="1476.0" y1="1234" x2="1526.0" y2="1234"/>
+  <line x1="1476.0" y1="1252" x2="1526.0" y2="1252"/>
+  <line x1="1476.0" y1="1270" x2="1510.0" y2="1270"/>
+</g>
+<text x="1500.0" y="1447.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Decisões, desvios e</text>
+<text x="1500.0" y="1489.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">resultados registrados</text>
+<text x="1500.0" y="1531.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">em cada etapa e</text>
+<text x="1500.0" y="1573.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">incorporados ao TCC</text>
+<path d="M1500.0 812 V870.0 H300.0 V910" fill="none" stroke="#8c8c8c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M282.0 904 L300.0 930 L318.0 904 z" fill="#8c8c8c"/>
+</svg>

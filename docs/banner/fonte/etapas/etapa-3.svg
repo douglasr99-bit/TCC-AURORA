@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840">
+<title>Etapa 3 – Prototipação</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect x="40" y="40" width="520" height="760" rx="28" fill="#f4f4f4" stroke="#cccccc" stroke-width="3"/>
+<path d="M40 68 a28 28 0 0 1 28 -28 h464 a28 28 0 0 1 28 28 v172 h-520 z" fill="#111111"/>
+<circle cx="112" cy="140" r="34" fill="#fff"/>
+<text x="112" y="154" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="40" font-weight="700" fill="#111111" text-anchor="middle">3</text>
+<text x="166" y="153" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="36" font-weight="700" fill="#fff">Prototipação</text>
+<circle cx="300.0" cy="340" r="80" fill="#fff" stroke="#cccccc" stroke-width="3"/>
+<g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="244.0" y="294" width="112" height="92" rx="10"/>
+  <line x1="244.0" y1="316" x2="356.0" y2="316"/>
+  <circle cx="258.0" cy="305" r="2.5" fill="#111111"/><circle cx="270.0" cy="305" r="2.5" fill="#111111"/>
+  <rect x="258.0" y="330" width="38" height="42" rx="4"/>
+  <line x1="308.0" y1="334" x2="342.0" y2="334"/>
+  <line x1="308.0" y1="350" x2="342.0" y2="350"/>
+  <line x1="308.0" y1="366" x2="330.0" y2="366"/>
+</g>
+<text x="300.0" y="547.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">Wireframes das telas</text>
+<text x="300.0" y="589.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">principais, com foco</text>
+<text x="300.0" y="631.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">na prevenção e no</text>
+<text x="300.0" y="673.0" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="29" fill="#1a1a1a" text-anchor="middle">tratamento de erros</text>
+</svg>
